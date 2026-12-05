@@ -39,9 +39,8 @@
             <h1>Chamillion<br>$ Heist</h1>
 
             <p class="project-page-intro">
-                An asymmetric multiplayer game where a team of
-                chameleon thieves attempts to steal artifacts from
-                a museum while rhino guards try to stop them.
+                I worked on multiplayer gameplay and UI for an asymmetric museum heist game,
+                from joining the lobby to playing as a thief or guard.
             </p>
 
 
@@ -111,201 +110,52 @@
     </section>
 
 
-    <!-- OVERVIEW -->
     <section class="project-detail-section">
-
         <div class="project-detail-label">
             <p>01</p>
-            <span>OVERVIEW</span>
+            <span>MY WORK</span>
         </div>
 
         <div class="project-detail-content">
-
-            <h2>The Project</h2>
+            <h2>What I Built</h2>
 
             <p class="large-paragraph">
-                Chameleons vs Rhinos is a fast-paced asymmetric
-                multiplayer game designed around two very different
-                player roles.
+                I worked on player spawning, artifact interactions and team-specific gameplay. I also built the lobby, menus, role tutorials and versus screen.
             </p>
 
             <p>
-                Chameleons play as thieves attempting to infiltrate
-                a museum, steal valuable artifacts and escape.
-                Rhinos act as guards and must patrol the museum,
-                chase thieves and prevent the robbery.
+                The two roles needed different instructions and interactions while sharing the same match state. I connected the player-facing flow to the systems that put each player into the match.
             </p>
-
-            <p>
-                The game was designed to be easy to understand,
-                fast to play and readable for a younger target audience.
-            </p>
-
         </div>
-
     </section>
 
-
-    <!-- MY ROLE -->
     <section class="project-detail-section">
-
         <div class="project-detail-label">
             <p>02</p>
-            <span>MY ROLE</span>
-        </div>
-
-        <div class="project-detail-content">
-
-            <h2>What I Worked On</h2>
-
-            <p class="large-paragraph">
-                I worked primarily on gameplay programming,
-                multiplayer systems, UI and player-facing systems.
-            </p>
-
-            <div class="role-grid">
-
-                <div class="role-card">
-                    <h3>Multiplayer</h3>
-                    <p>
-                        Implemented and worked with WebRTC,
-                        RPC calls, multiplayer spawning and
-                        synchronization between players.
-                    </p>
-                </div>
-
-                <div class="role-card">
-                    <h3>Gameplay</h3>
-                    <p>
-                        Worked on player interactions, team-specific
-                        mechanics, artifact handling and game-state logic.
-                    </p>
-                </div>
-
-                <div class="role-card">
-                    <h3>UI</h3>
-                    <p>
-                        Developed the lobby, menus, tutorial screens,
-                        versus screen and other player feedback systems.
-                    </p>
-                </div>
-
-                <div class="role-card">
-                    <h3>Presentation</h3>
-                    <p>
-                        Worked on camera transitions, intro sequences,
-                        skin previews and visual polish.
-                    </p>
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- TECHNICAL SECTION -->
-    <section class="project-detail-section">
-
-        <div class="project-detail-label">
-            <p>03</p>
             <span>TECHNICAL</span>
         </div>
 
         <div class="project-detail-content">
-
-            <h2>Multiplayer Systems</h2>
+            <h2>Keeping Clients in Sync</h2>
 
             <p class="large-paragraph">
-                Multiplayer was one of the main technical challenges
-                of the project.
+                I used Godot’s multiplayer API and WebRTC to connect players. RPCs communicated gameplay actions, and the host controlled key match-state decisions.
             </p>
 
             <p>
-                The game uses Godot's multiplayer API together with
-                WebRTC. Gameplay actions are communicated through RPCs,
-                while important game-state decisions are controlled by
-                the host.
+                Player spawning and artifact handling had to work across clients. Keeping key decisions on the host gave connected players a shared match state.
             </p>
 
             <div class="technical-diagram">
-
                 <div>Player Client</div>
-                <span>→</span>
+                <span aria-hidden="true">→</span>
                 <div>WebRTC</div>
-                <span>→</span>
+                <span aria-hidden="true">→</span>
                 <div>Host</div>
-                <span>→</span>
+                <span aria-hidden="true">→</span>
                 <div>Game State</div>
-
             </div>
-
-            <p>
-                Working with multiplayer taught me to think about
-                authority, ownership and synchronization rather than
-                treating gameplay as purely local logic.
-            </p>
-
         </div>
-
-    </section>
-
-
-    <!-- GAMEPLAY SYSTEMS -->
-    <section class="project-detail-section">
-
-        <div class="project-detail-label">
-            <p>04</p>
-            <span>GAMEPLAY</span>
-        </div>
-
-        <div class="project-detail-content">
-
-            <h2>Asymmetric Roles</h2>
-
-            <div class="two-column-system">
-
-                <div>
-
-                    <h3>Chameleons</h3>
-
-                    <p>
-                        The chameleons are quick thieves built around
-                        stealth and movement.
-                    </p>
-
-                    <ul>
-                        <li>Third-person perspective</li>
-                        <li>Camouflage while stationary</li>
-                        <li>Artifact stealing</li>
-                        <li>Escape-focused gameplay</li>
-                    </ul>
-
-                </div>
-
-
-                <div>
-
-                    <h3>Rhinos</h3>
-
-                    <p>
-                        The rhinos are guards designed around control,
-                        chasing and preventing the robbery.
-                    </p>
-
-                    <ul>
-                        <li>First-person perspective</li>
-                        <li>Capture and jail system</li>
-                        <li>Defensive gameplay</li>
-                    </ul>
-
-                </div>
-
-            </div>
-
-        </div>
-
     </section>
 
 
@@ -325,71 +175,38 @@
     </section>
 
 
-    <!-- PLAYTESTING -->
     <section class="project-detail-section">
-
         <div class="project-detail-label">
-            <p>05</p>
+            <p>03</p>
             <span>ITERATION</span>
         </div>
 
         <div class="project-detail-content">
-
-            <h2>Playtesting & Iteration</h2>
+            <h2>Making Roles Easier to Learn</h2>
 
             <p class="large-paragraph">
-                Playtesting was used to identify where players became
-                confused and where gameplay needed clearer feedback.
+                Playtests with the 9–12 age group in mind showed where the roles and interactions needed clearer feedback.
             </p>
 
             <p>
-                Because the game was designed for players aged 9–12,
-                readability was especially important.
+                We simplified the tutorials and made interactions easier to recognize so players had less to remember once the match started.
             </p>
-
-            <p>
-                We focused on reducing unnecessary complexity,
-                improving tutorial communication and making interactions
-                easier to recognize without requiring players to
-                remember large amounts of information.
-            </p>
-
         </div>
-
     </section>
 
-
-    <!-- WHAT I LEARNED -->
     <section class="project-detail-section">
-
         <div class="project-detail-label">
-            <p>06</p>
+            <p>04</p>
             <span>REFLECTION</span>
         </div>
 
         <div class="project-detail-content">
-
             <h2>What I Learned</h2>
 
             <p class="large-paragraph">
-                The project gave me practical experience building
-                systems that needed to work for multiple players
-                rather than only one local player.
+                I learned to decide early which client owns an action, which decisions belong to the host and what state each player needs to see.
             </p>
-
-            <p>
-                I became more comfortable working with RPCs,
-                multiplayer authority, player spawning and synchronization.
-            </p>
-
-            <p>
-                It also reinforced how important player feedback,
-                readability and iteration are when building a game
-                for a specific audience.
-            </p>
-
         </div>
-
     </section>
 
 

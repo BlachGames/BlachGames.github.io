@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VR Ambulance Training | Alexander Blach</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="nav-container">
+
+            <a href="../index.html" class="logo">AB.</a>
+
+            <div class="nav-links">
+                <a href="../index.html#projects">Projects</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#skills">Skills</a>
+                <a href="../index.html#contact">Contact</a>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- PROJECT HERO -->
+    <header class="project-page-hero">
+
+        <div class="project-page-header">
+
+            <p class="eyebrow">UNITY / VR</p>
+
+            <h1>VR Ambulance<br>Training</h1>
+
+            <p class="project-page-intro">
+                I built VR interaction and performance feedback systems for a Meta Quest
+                prototype that simulates assessing patients at an incident scene.
+            </p>
+        </div>
+
+
+        <div class="project-meta">
+
+            <div>
+                <span>ENGINE</span>
+                <p>Unity</p>
+            </div>
+
+            <div>
+                <span>LANGUAGE</span>
+                <p>C#</p>
+            </div>
+
+            <div>
+                <span>PLATFORM</span>
+                <p>Meta Quest</p>
+            </div>
+
+            <div>
+                <span>FOCUS</span>
+                <p>XR Training Systems</p>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <section class="project-detail-section">
+        <div class="project-detail-label">
+            <p>01</p>
+            <span>MY WORK</span>
+        </div>
+
+        <div class="project-detail-content">
+            <h2>What I Built</h2>
+
+            <p class="large-paragraph">
+                I built the VR interactions, patient assessment and scene-awareness tracking for a Unity training prototype. I also built the debrief that turns the recorded actions into feedback.
+            </p>
+        </div>
+    </section>
+
+    <section class="project-detail-section">
+        <div class="project-detail-label">
+            <p>02</p>
+            <span>ASSESSMENT</span>
+        </div>
+
+        <div class="project-detail-content">
+            <h2>Tracking Patient Checks</h2>
+
+            <p class="large-paragraph">
+                I implemented Response, Breathing and Major Bleeding checks for each patient. The system records which checks were completed and when.
+            </p>
+
+            <p>
+                Recording the checks per patient lets the debrief show what the trainee assessed when they approached a patient.
+            </p>
+        </div>
+    </section>
+
+    <section class="project-detail-section">
+        <div class="project-detail-label">
+            <p>03</p>
+            <span>SCENE AWARENESS</span>
+        </div>
+
+        <div class="project-detail-content">
+            <h2>Recording What the Trainee Did First</h2>
+
+            <p class="large-paragraph">
+                I recorded the scenario start time, which patients the trainee saw, the first patient they approached and how much time elapsed before that approach.
+            </p>
+
+            <p>
+                Tracking sightings and approaches separately lets the debrief distinguish the patients the trainee noticed from the patient they chose to approach first.
+            </p>
+        </div>
+    </section>
+
+    <section class="project-detail-section">
+        <div class="project-detail-label">
+            <p>04</p>
+            <span>DEBRIEF</span>
+        </div>
+
+        <div class="project-detail-content">
+            <h2>Turning Events Into Feedback</h2>
+
+            <p class="large-paragraph">
+                I used the recorded assessment completions and scene-awareness events to build a performance debrief. It brings the first approach, elapsed time and completed checks together for review.
+            </p>
+
+            <div class="technical-diagram">
+                <div>Scenario Events</div>
+                <span aria-hidden="true">→</span>
+                <div>Process Results</div>
+                <span aria-hidden="true">→</span>
+                <div>Trainee Debrief</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="project-detail-section">
+        <div class="project-detail-label">
+            <p>05</p>
+            <span>XR DEVELOPMENT</span>
+        </div>
+
+        <div class="project-detail-content">
+            <h2>Building for Meta Quest</h2>
+
+            <p class="large-paragraph">
+                I used Unity’s XR Interaction Toolkit to implement controller ray interactions and teleport locomotion, and deployed the prototype to Meta Quest.
+            </p>
+        </div>
+    </section>
+
+    <section class="project-detail-section">
+        <div class="project-detail-label">
+            <p>06</p>
+            <span>ITERATION</span>
+        </div>
+
+        <div class="project-detail-content">
+            <h2>Testing the Scenario in the Headset</h2>
+
+            <p class="large-paragraph">
+                I used on-device testing to check the flow from moving through the scene to completing an assessment and reviewing the debrief.
+            </p>
+
+            <p>
+                The project taught me to test the interaction and its recorded event together. The debrief can only explain a session clearly when the events reflect what the trainee actually did.
+            </p>
+        </div>
+    </section>
+
+    <section class="next-project">
+        <p class="eyebrow">NEXT PROJECT</p>
+        <a href="chronoblade.html">ChronoBlade →</a>
+    </section>
+
+
+    <footer>
+
+        <p>© 2026 Alexander Blach</p>
+
+        <div class="footer-links">
+            <a href="../index.html">Home</a>
+            <a href="https://github.com/BlachGames" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
